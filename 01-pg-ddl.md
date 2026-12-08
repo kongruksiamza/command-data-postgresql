@@ -59,5 +59,4 @@ DROP COLUMN employee_email;
 DROP TABLE employees;
 ```
 
-<!-- จัดทำโดย ก้องรักสยาม 
-(ใช้ประกอบสื่อการสอน PostgreSQL เท่านั้น) -->
+<!-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น) -->
