@@ -118,5 +118,4 @@ SELECT firstname , salary , department FROM employees
 ORDER BY department ASC , salary DESC;
 ```
 
-<!-- จัดทำโดย ก้องรักสยาม 
-(ใช้ประกอบสื่อการสอน PostgreSQL เท่านั้น) -->
+<!-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น) -->
