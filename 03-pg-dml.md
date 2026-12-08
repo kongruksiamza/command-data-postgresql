@@ -83,5 +83,4 @@ DELETE FROM employees;
 TRUNCATE TABLE employees RESTART IDENTITY;
 ```
 
-<!-- จัดทำโดย ก้องรักสยาม 
-(ใช้ประกอบสื่อการสอน PostgreSQL เท่านั้น) -->
+<!-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น) -->
