@@ -1,5 +1,17 @@
 # 🔒 Constraints
 ## 🔑 PRIMARY KEY  
+### ตั้งค่า Primary Key
+```
+ALTER TABLE employees
+ADD CONSTRAINT pk_employees
+PRIMARY KEY (id);
+```
+### ยกเลิก Primary Key
+```
+ALTER TABLE employees
+DROP CONSTRAINT pk_employees;
+```
+### AUTO INCREMENT
 ```
 CREATE TABLE employees (
     id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
