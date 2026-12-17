@@ -82,7 +82,8 @@ LIMIT 5 OFFSET 10;
 ## 🎯 WHERE
 ### ดึงข้อมูลพนักงานฝ่ายไอที
 ```
-SELECT * FROM employees
+SELECT *
+FROM employees
 WHERE department = 'ฝ่ายไอที';
 ```
 
