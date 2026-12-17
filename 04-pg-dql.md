@@ -89,7 +89,8 @@ WHERE department = 'ฝ่ายไอที';
 ## ↕️ ORDER BY
 ### เรียงชื่อพนักงานฝ่ายไอที (A-Z)
 ```
-SELECT firstname , salary , department FROM employees
+SELECT firstname , salary , department
+FROM employees
 WHERE department = 'ฝ่ายไอที'
 ORDER BY firstname ASC;
 ```
