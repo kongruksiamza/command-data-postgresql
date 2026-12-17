@@ -96,25 +96,29 @@ ORDER BY firstname ASC;
 
 ### เรียงชื่อพนักงานฝ่ายไอที (Z-A)
 ```
-SELECT firstname , salary , department FROM employees
+SELECT firstname , salary , department
+FROM employees
 WHERE department = 'ฝ่ายไอที'
 ORDER BY firstname DESC;
 ```
 ### เรียงเงินเดือนพนักงาน (น้อยไปมาก)
 ```
-SELECT firstname , salary , department FROM employees
+SELECT firstname , salary , department
+FROM employees
 WHERE department = 'ฝ่ายไอที'
 ORDER BY salary ASC;
 ```
 ### เรียงเงินเดือนพนักงาน (มากไปน้อย)
 ```
-SELECT firstname , salary , department FROM employees
+SELECT firstname , salary , department
+FROM employees
 WHERE department = 'ฝ่ายไอที'
 ORDER BY salary DESC;
 ```
 ### เรียงตามชื่อแผนกและเงินเดือน
 ```
-SELECT firstname , salary , department FROM employees
+SELECT firstname , salary , department
+FROM employees
 ORDER BY department ASC , salary DESC;
 ```
 
