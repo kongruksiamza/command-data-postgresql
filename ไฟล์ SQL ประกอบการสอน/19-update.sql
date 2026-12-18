@@ -26,3 +26,5 @@ WHERE id=17;
 UPDATE employees
 SET salary = salary+5000
 RETURNING firstname,department,OLD.salary,NEW.salary;
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
