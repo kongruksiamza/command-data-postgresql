@@ -6,3 +6,5 @@ CHECK(salary>0);
 -- ยกเลิก CHECK
 ALTER TABLE employees
 DROP CONSTRAINT chk_salary;
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
