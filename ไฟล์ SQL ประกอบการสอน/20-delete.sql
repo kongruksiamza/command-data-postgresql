@@ -9,3 +9,5 @@ WHERE department = 'ฝ่ายไอที';
 
 -- ลบข้อมูลทั้งหมด
 DELETE FROM employees;
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
