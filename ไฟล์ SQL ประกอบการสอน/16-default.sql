@@ -13,3 +13,5 @@ ALTER COLUMN department SET DEFAULT 'แผนกทั่วไป';
 -- ยกเลิกแผนกเริ่มต้น
 ALTER TABLE employees
 ALTER COLUMN department DROP DEFAULT;
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
