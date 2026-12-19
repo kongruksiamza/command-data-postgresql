@@ -37,18 +37,21 @@ VALUES
 
 ### แสดงเงินเดือนที่ไม่ซ้ำกัน
 ```
-SELECT DISTINCT salary FROM employees;
+SELECT DISTINCT salary 
+FROM employees;
 ```
 ### แสดงชื่อแผนกและเงินเดือนที่ไม่ซ้ำกัน
 ```
-SELECT DISTINCT department , salary FROM employees;
+SELECT DISTINCT department , salary 
+FROM employees;
 ```
 
 ## 🎯 DISTINCT ON
 ### แสดงข้อมูลพนักงานโดยที่ชื่อแผนกไม่ซ้ำกัน
 ```
 SELECT DISTINCT ON (department)
-firstname , salary , department FROM employees;
+firstname , salary , department 
+FROM employees;
 ```
 
 ## 🏷️ Aliases
