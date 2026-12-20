@@ -243,7 +243,7 @@ FROM employees;
 
 ### หาจำนวนพนักงานในแต่ละแผนก
 ```
-SELECT department, COUNT(*) AS total_employee
+SELECT department, COUNT(*) AS total_employees
 FROM employees
 GROUP BY department -- จัดกลุ่มตามชื่อแผนก
 ORDER BY total_employee ASC; -- เรียงจากน้อยไปมาก
