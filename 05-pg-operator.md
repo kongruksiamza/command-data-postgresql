@@ -246,7 +246,7 @@ FROM employees;
 SELECT department, COUNT(*) AS total_employees
 FROM employees
 GROUP BY department -- จัดกลุ่มตามชื่อแผนก
-ORDER BY total_employee ASC; -- เรียงจากน้อยไปมาก
+ORDER BY total_employees ASC; -- เรียงจากน้อยไปมาก
 ```
 
 ### หาเงินเดือนเฉลี่ยของพนักงานในแต่ละแผนก
