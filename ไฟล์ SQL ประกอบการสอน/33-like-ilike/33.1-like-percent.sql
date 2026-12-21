@@ -18,3 +18,4 @@ SELECT *
 FROM employees
 WHERE firstname LIKE '%นก%';
 
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
