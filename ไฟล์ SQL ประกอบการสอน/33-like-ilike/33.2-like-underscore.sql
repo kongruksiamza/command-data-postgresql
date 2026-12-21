@@ -8,3 +8,4 @@ SELECT *
 FROM employees
 WHERE firstname LIKE 'สม___';
 
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
