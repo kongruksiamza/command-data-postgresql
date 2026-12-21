@@ -268,7 +268,7 @@ ORDER BY department ASC; -- เรียงตามพยัญชนะไป�
 ```
 
 ## 🔎 HAVING
-### แสดงเฉพาะแผนกที่มีพนักงานมากกว่า 5 คน
+### แสดงเฉพาะกลุ่มแผนกที่มีพนักงานมากกว่า 5 คน
 ```
 SELECT department,
        COUNT(department) AS total_employees
