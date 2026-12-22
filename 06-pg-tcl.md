@@ -10,13 +10,17 @@ SET salary = salary+10000
 WHERE id = 1;
 
 -- ตรวจสอบข้อมูล
-SELECT * FROM employees WHERE id=1;
+SELECT * 
+FROM employees 
+WHERE id=1;
 
 -- ยืนยันการเปลี่ยนแปลง
 COMMIT; 
 
 -- ตรวจสอบอีกรอบ
-SELECT * FROM employees WHERE id=1;
+SELECT * 
+FROM employees 
+WHERE id=1;
 ```
 
 ## ↩️ ROLLBACK 
@@ -32,14 +36,18 @@ SET firstname='ลูฟี่',lastname='หมวกฟาง'
 WHERE id = 1;
 
 -- ตรวจสอบข้อมูลหลังอัปเดต
-SELECT * FROM employees WHERE id=1;
+SELECT * 
+FROM employees 
+WHERE id=1;
 ```
 ```
 --ย้อนไปจุดเริ่มต้น
 ROLLBACK;
 
 -- ตรวจสอบข้อมูลล่าสุด
-SELECT * FROM employees WHERE id=1;
+SELECT * 
+FROM employees 
+WHERE id=1;
 ```
 ### ยกเลิกอัปเดตข้อมูลทั้งหมด (UPDATE)
 ```
@@ -51,13 +59,15 @@ UPDATE employees
 SET firstname='Test',lastname='Test';
 
 -- ตรวจสอบข้อมูลหลังอัปเดต
-SELECT * FROM employees;
+SELECT * 
+FROM employees;
 
 --ย้อนไปจุดเริ่มต้น (ดึงข้อมูลกลับมา)
 ROLLBACK;
 
 -- ตรวจสอบข้อมูลล่าสุด
-SELECT * FROM employees;
+SELECT * 
+FROM employees;
 ```
 
 ### ยกเลิกลบข้อมูลทั้งหมด (DELETE)
@@ -69,13 +79,15 @@ BEGIN;
 DELETE FROM employees;
 
 -- ตรวจสอบข้อมูลหลังลบ
-SELECT * FROM employees;
+SELECT * 
+FROM employees;
 
 --ย้อนไปจุดเริ่มต้น (ดึงข้อมูลกลับมา)
 ROLLBACK;
 
 -- ตรวจสอบข้อมูลล่าสุด
-SELECT * FROM employees;
+SELECT * 
+FROM employees;
 ```
 
 ## 📍 SAVEPOINT
@@ -91,7 +103,9 @@ SET salary = 100000
 WHERE id = 1;
 
 -- ตรวจสอบข้อมูลเงินเดือน
-SELECT * FROM employees WHERE id=1;
+SELECT * 
+FROM employees 
+WHERE id=1;
 
 -- สร้างจุดย้อนกลับ
 SAVEPOINT salary_updated;
@@ -104,7 +118,9 @@ SET department = 'ฝ่ายบุคคล'
 WHERE id = 1;
 
 -- ตรวจสอบข้อมูลแผนก
-SELECT * FROM employees WHERE id=1;
+SELECT * 
+FROM employees 
+WHERE id=1;
 
 -- ยกเลิกการย้ายแผนกและวิ่งกลับไปที่จุดย้อนกลับ
 ROLLBACK TO SAVEPOINT salary_updated;
@@ -113,7 +129,9 @@ ROLLBACK TO SAVEPOINT salary_updated;
 COMMIT; 
 
 -- ตรวจสอบข้อมูลล่าสุด
-SELECT * FROM employees WHERE id=1;
+SELECT * 
+FROM employees 
+WHERE id=1;
 ```
 
 <!-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น) -->
