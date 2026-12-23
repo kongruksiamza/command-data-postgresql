@@ -34,3 +34,5 @@ COMMIT;
 SELECT * 
 FROM employees 
 WHERE id=1;
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
