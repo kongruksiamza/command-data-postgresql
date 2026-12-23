@@ -54,7 +54,7 @@ WHERE id=1;
 -- เริ่มต้น Transaction
 BEGIN; 
 
--- ดำเนินการแก้ไขข้อมูล
+-- แก้ไขข้อมูลทั้งหมด
 UPDATE employees
 SET firstname='Test',lastname='Test';
 
