@@ -122,9 +122,9 @@ CREATE TABLE projects (
   CHECK (end_date IS NULL OR start_date IS NULL OR end_date >= start_date)
 );
 ```
-## 🗂️ สร้างตารางกลาง (employee_projects)
+## 🗂️ สร้างตารางกลาง (employees_projects)
 ```
-CREATE TABLE employee_projects (
+CREATE TABLE employees_projects (
   emp_id     VARCHAR(10) NOT NULL,
   project_id VARCHAR(5) NOT NULL,
   positions  VARCHAR(50), -- หน้าที่ของพนักงานในแต่ละโครงการ
@@ -152,9 +152,9 @@ INSERT INTO projects (project_id, project_name, start_date, end_date) VALUES
 ('PJ005', 'ระบบวิเคราะห์ข้อมูลยอดขาย', '2027-05-01', '2027-11-30'),
 ('PJ006', 'ระบบจัดการเอกสารออนไลน์', '2027-06-01', '2027-12-31');
 ```
-### ตารางกลาง (employee_projects)
+### ตารางกลาง (employees_projects)
 ```
-INSERT INTO employee_projects (emp_id, project_id, positions) VALUES
+INSERT INTO employees_projects (emp_id, project_id, positions) VALUES
 ('EMP001', 'PJ001', 'Project Manager'),
 ('EMP001', 'PJ002', 'System Analyst'),
 ('EMP002', 'PJ001', 'Programmer'),
@@ -175,7 +175,7 @@ INSERT INTO employee_projects (emp_id, project_id, positions) VALUES
 ### ดึงข้อมูล
 ```
 SELECT * FROM projects;
-SELECT * FROM employee_projects;
+SELECT * FROM employees_projects;
 ```
 ### ลบพนักงานที่เข้าร่วมโครงการ
 ```
