@@ -15,7 +15,7 @@ SELECT
     p.project_name,
     ep.positions
 FROM employees AS e
-JOIN employee_projects AS ep
+JOIN employees_projects AS ep
     ON e.emp_id = ep.emp_id
 JOIN projects AS p
     ON ep.project_id = p.project_id
@@ -64,7 +64,7 @@ ON e.dept_id = d.dept_id;
 ```
 SELECT e.emp_id, e.emp_name, p.project_id, p.project_name
 FROM employees AS e
-FULL JOIN employee_projects AS ep
+FULL JOIN employees_projects AS ep
 ON e.emp_id = ep.emp_id
 FULL JOIN projects AS p
 ON ep.project_id = p.project_id;
@@ -85,7 +85,7 @@ ORDER BY e.emp_id;
 SELECT e.emp_name, 
 p.project_name, positions
 FROM employees AS e
-LEFT JOIN employee_projects AS ep 
+LEFT JOIN employees_projects AS ep 
 ON ep.emp_id = e.emp_id
 LEFT JOIN projects AS p 
 ON p.project_id  = ep.project_id
@@ -96,7 +96,7 @@ ORDER BY e.emp_id, p.project_id;
 SELECT p.project_id, p.project_name, 
   COUNT(ep.emp_id) AS members
 FROM projects AS p
-LEFT JOIN employee_projects AS ep 
+LEFT JOIN employees_projects AS ep 
 ON ep.project_id = p.project_id
 GROUP BY p.project_id, p.project_name
 ORDER BY p.project_id;
