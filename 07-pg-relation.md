@@ -201,7 +201,7 @@ WHERE emp_id = 'EMP002';
 ### เปลี่ยนรหัสโครงการ
 ```
 UPDATE projects
-SET project_id = 'PJ010'
+SET project_id = 'PJ100'
 WHERE project_id = 'PJ001';
 ```
 
