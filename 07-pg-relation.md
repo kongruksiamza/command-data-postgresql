@@ -195,8 +195,8 @@ WHERE project_id = 'PJ006';
 ### เปลี่ยนรหัสพนักงาน
 ```
 UPDATE employees
-SET emp_id = 'EMP100'
-WHERE emp_id = 'EMP001';
+SET emp_id = 'EMP200'
+WHERE emp_id = 'EMP002';
 ```
 ### เปลี่ยนรหัสโครงการ
 ```
