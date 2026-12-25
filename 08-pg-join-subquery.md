@@ -2,9 +2,10 @@
 ## 🔗 INNER JOIN
 ### แสดงข้อมูลพนักงานที่มีแผนกครบถ้วน
 ```
-SELECT e.emp_name AS name, d.dept_name
+SELECT e.emp_name, d.dept_name
 FROM employees e
-INNER JOIN departments d ON e.dept_id = d.dept_id;
+INNER JOIN departments d 
+ON e.dept_id = d.dept_id;
 ```
 
 ### แสดงพนักงาน โครงการ และหน้าที่
@@ -26,7 +27,8 @@ ORDER BY e.emp_id, p.project_id;
 ```
 SELECT e.emp_id, e.emp_name , d.dept_name
 FROM employees e
-LEFT JOIN departments d ON d.dept_id = e.dept_id;
+LEFT JOIN departments d 
+ON d.dept_id = e.dept_id;
 ```
 
 ### แสดงข้อมูลพนักงานที่มีบัญชีผู้ใช้
