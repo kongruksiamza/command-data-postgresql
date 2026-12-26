@@ -128,7 +128,7 @@ FROM employees
 WHERE salary > ANY (
     SELECT salary
     FROM employees
-    WHERE dept_id = 'DP01'
+    WHERE dept_id = 'DP05'
 );
 ```
 ## 🌐 ALL 
@@ -139,7 +139,7 @@ FROM employees
 WHERE salary > ALL (
     SELECT salary
     FROM employees
-    WHERE dept_id = 'DP01'
+    WHERE dept_id = 'DP05'
 );
 ```
 ## 👁️ EXISTS
