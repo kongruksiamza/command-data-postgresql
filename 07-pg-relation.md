@@ -160,8 +160,6 @@ INSERT INTO projects (project_id, project_name, start_date, end_date) VALUES
 ### ตารางกลาง (employees_projects)
 ```
 INSERT INTO employees_projects (emp_id, project_id, positions) VALUES
-('EMP001', 'PJ001', 'Project Manager'),
-('EMP001', 'PJ002', 'System Analyst'),
 ('EMP002', 'PJ001', 'Programmer'),
 ('EMP002', 'PJ002', 'Web Developer'),
 ('EMP003', 'PJ001', 'Database Designer'),
@@ -174,7 +172,9 @@ INSERT INTO employees_projects (emp_id, project_id, positions) VALUES
 ('EMP008', 'PJ005', 'Project Manager'),
 ('EMP009', 'PJ005', 'Data Analyst'),
 ('EMP010', 'PJ004', 'Programmer'),
-('EMP010', 'PJ005', 'Data Engineer');
+('EMP010', 'PJ005', 'Data Engineer'),
+('EMP011', 'PJ001', 'Project Manager'),
+('EMP011', 'PJ002', 'System Analyst');
 ```
 ## 🧩 ทดสอบ Constraints (M : N)
 ### ดึงข้อมูล
