@@ -61,47 +61,15 @@ FROM employees AS e
 FULL OUTER JOIN departments AS d 
 ON e.dept_id = d.dept_id;
 ```
-
-### แสดงพนักงานทุกคนและทุกโครงการ 
-```
-SELECT e.emp_id, e.emp_name, p.project_id, p.project_name
-FROM employees AS e
-FULL JOIN employees_projects AS ep
-ON e.emp_id = ep.emp_id
-FULL JOIN projects AS p
-ON ep.project_id = p.project_id;
-```
-## 🧩 JOIN หลายตาราง
+## 🧩 FULL OUTER JOIN หลายตาราง
 ### ตารางพนักงาน + แผนก + บัญชีผู้ใช้
 ```
 SELECT e.emp_name, d.dept_name, u.email
 FROM employees AS e
-LEFT JOIN departments  AS d 
-ON d.dept_id = e.dept_id
-LEFT JOIN employees_accounts AS u 
-ON u.email = e.email
-ORDER BY e.emp_id;
-```
-### ดูว่าพนักงานแต่ละคนอยู่โครงการใดและมีหน้าที่อะไรบ้าง 
-```
-SELECT e.emp_name, 
-p.project_name, positions
-FROM employees AS e
-LEFT JOIN employees_projects AS ep 
-ON ep.emp_id = e.emp_id
-LEFT JOIN projects AS p 
-ON p.project_id  = ep.project_id
-ORDER BY e.emp_id, p.project_id;
-```
-### แสดงจำนวนสมาชิกในแต่ละโครงการ
-```
-SELECT p.project_id, p.project_name, 
-  COUNT(ep.emp_id) AS members
-FROM projects AS p
-LEFT JOIN employees_projects AS ep 
-ON ep.project_id = p.project_id
-GROUP BY p.project_id, p.project_name
-ORDER BY p.project_id;
+FULL JOIN departments  AS d 
+ON e.dept_id = d.dept_id
+FULL JOIN employees_accounts AS u 
+ON e.email = u.email;
 ```
 
 # 📋 Subquery
