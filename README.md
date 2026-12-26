@@ -75,7 +75,6 @@
   - [LEFT JOIN](https://github.com/kongruksiamza/command-data-postgresql/blob/main/08-pg-join-subquery.md#%EF%B8%8F-left-join)
   - [RIGHT JOIN](https://github.com/kongruksiamza/command-data-postgresql/blob/main/08-pg-join-subquery.md#%EF%B8%8F-right-join)
   - [FULL OUTER JOIN](https://github.com/kongruksiamza/command-data-postgresql/blob/main/08-pg-join-subquery.md#%EF%B8%8F-full-outer-join)
-  - [JOIN หลายตาราง](https://github.com/kongruksiamza/command-data-postgresql/blob/main/08-pg-join-subquery.md#-join-%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87)
 
 - [Subquery](https://github.com/kongruksiamza/command-data-postgresql/blob/main/08-pg-join-subquery.md#-subquery)
   - [Single Row](https://github.com/kongruksiamza/command-data-postgresql/blob/main/08-pg-join-subquery.md#1%EF%B8%8F%E2%83%A3-single-row-subquery)
