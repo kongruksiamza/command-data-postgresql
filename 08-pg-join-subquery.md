@@ -54,15 +54,7 @@ ON e.dept_id = d.dept_id;
 ```
 
 ## ↔️ FULL OUTER JOIN
-### แสดงข้อมูลพนักงานและแผนกทั้งหมด 
-```
-SELECT e.emp_id , e.emp_name , d.dept_name
-FROM employees AS e
-FULL OUTER JOIN departments AS d 
-ON e.dept_id = d.dept_id;
-```
-## 🧩 FULL OUTER JOIN หลายตาราง
-### ตารางพนักงาน + แผนก + บัญชีผู้ใช้
+### แสดงข้อมูลพนักงาน + แผนก + บัญชีผู้ใช้ (หลายตาราง)
 ```
 SELECT e.emp_name, d.dept_name, u.email
 FROM employees AS e
