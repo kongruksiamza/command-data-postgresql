@@ -45,7 +45,7 @@ ON e.email = a.email
 ORDER BY e.emp_id;
 ```
 
-### นับจำนวนสมาชิกในแต่ละโครงการ (รวมโครงการที่ไม่มีคนด้วย)
+### นับจำนวนสมาชิกในแต่ละโครงการ
 ```
 SELECT p.project_id, p.project_name, COUNT(ep.emp_id) AS members
 FROM projects AS p
