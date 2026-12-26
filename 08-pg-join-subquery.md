@@ -10,11 +10,7 @@ ON e.dept_id = d.dept_id;
 
 ### แสดงพนักงาน โครงการ และหน้าที่
 ```
-SELECT
-    e.emp_id,
-    e.emp_name,
-    p.project_name,
-    ep.positions
+SELECT e.emp_id,e.emp_name,p.project_name,ep.positions
 FROM employees AS e
 JOIN employees_projects AS ep
 ON e.emp_id = ep.emp_id
@@ -33,12 +29,7 @@ ON e.dept_id = d.dept_id;
 
 ### แสดงข้อมูลพนักงานที่มีบัญชีผู้ใช้
 ```
-SELECT
-    e.emp_id,
-    e.emp_name,
-    e.email,
-    a.user_id,
-	a.passwords
+SELECT e.emp_id, e.emp_name, e.email,a.user_id, a.passwords
 FROM employees AS e
 LEFT JOIN employees_accounts AS a
 ON e.email = a.email
