@@ -41,7 +41,7 @@ SELECT
 	a.passwords
 FROM employees AS e
 LEFT JOIN employees_accounts AS a
-    ON e.email = a.email
+ON e.email = a.email
 ORDER BY e.emp_id;
 ```
 ## ➡️ RIGHT JOIN
