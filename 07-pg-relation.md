@@ -49,7 +49,8 @@ INSERT INTO employees (emp_id, emp_name, salary, email, dept_id) VALUES
 ('EMP007', 'อภิสิทธิ์', 26000, 'apisit@company.com', 'DP04'),
 ('EMP008', 'ชลธิชา', 45000, 'chon@company.com', 'DP04'),
 ('EMP009', 'ภัทรพล', 22000, 'pattharapol@company.com', 'DP05'),
-('EMP010', 'ศิริพร', 38000, 'siriporn@company.com', 'DP05');
+('EMP010', 'ศิริพร', 38000, 'siriporn@company.com', 'DP05'),
+('EMP011', 'ก้องรักสยาม', 28000, 'kong@company.com', 'DP05');
 ```
 
 ## 🔀 ทดสอบ Constraints (1 : N)
@@ -89,7 +90,7 @@ CREATE TABLE employees_accounts (
 ## 💾 บันทึกข้อมูล (1 : 1)
 ```
 INSERT INTO employees_accounts (user_id, email, passwords) VALUES
-('U01', 'kittipong@company.com', 'pass_001'),
+('U01', 'kong@company.com', 'pass_001'),
 ('U02', 'nattapon@company.com', 'pass_002'),
 ('U03', 'waraporn@company.com', 'pass_003'),
 ('U04', 'supawadee@company.com', 'pass_004'),
