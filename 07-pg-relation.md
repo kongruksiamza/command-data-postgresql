@@ -70,7 +70,7 @@ WHERE dept_id = 'DP06';
 ### เปลี่ยนรหัสแผนก
 ```
 UPDATE departments
-SET dept_id = 'DP10'
+SET dept_id = 'DP55'
 WHERE dept_id = 'DP01';
 ```
 # 🔗 One-to-One (1 : 1)
