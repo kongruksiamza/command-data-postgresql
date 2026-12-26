@@ -56,9 +56,9 @@ ON e.dept_id = d.dept_id;
 ## ↔️ FULL OUTER JOIN
 ### แสดงข้อมูลพนักงานและแผนกทั้งหมด 
 ```
-SELECT d.dept_name, e.emp_name
+SELECT e.emp_id , e.emp_name , d.dept_name
 FROM employees AS e
-FULL OUTER JOIN departments AS d
+FULL OUTER JOIN departments AS d 
 ON e.dept_id = d.dept_id;
 ```
 
