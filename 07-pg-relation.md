@@ -186,7 +186,7 @@ SELECT * FROM employees_projects;
 ### ลบพนักงานที่เข้าร่วมโครงการ
 ```
 DELETE FROM employees
-WHERE emp_id = 'EMP001';
+WHERE emp_id = 'EMP011';
 ```
 ### ลบโครงการที่มีพนักงานเข้าร่วม
 ```
