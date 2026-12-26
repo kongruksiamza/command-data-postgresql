@@ -86,7 +86,7 @@ WHERE (dept_id, salary) = (
     SELECT dept_id, MAX(salary)
     FROM employees
     GROUP BY dept_id
-    HAVING dept_id = 'DP01'
+    HAVING dept_id = 'DP02'
 );
 ```
 ## 🔢 Scalar Subquery
