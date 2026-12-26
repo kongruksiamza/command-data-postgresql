@@ -28,7 +28,7 @@ ORDER BY e.emp_id, p.project_id;
 SELECT e.emp_id, e.emp_name , d.dept_name
 FROM employees AS e
 LEFT JOIN departments AS d 
-ON d.dept_id = e.dept_id;
+ON e.dept_id = d.dept_id;
 ```
 
 ### แสดงข้อมูลพนักงานที่มีบัญชีผู้ใช้
