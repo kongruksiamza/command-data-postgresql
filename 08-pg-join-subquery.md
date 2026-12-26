@@ -47,7 +47,7 @@ ORDER BY e.emp_id;
 ## ➡️ RIGHT JOIN
 ### แสดงข้อมูลแผนกครบทุกแผนก
 ```
-SELECT e.emp_name , d.dept_name
+SELECT e.emp_id , e.emp_name , d.dept_name
 FROM employees AS e
 RIGHT JOIN departments AS d
 ON e.dept_id = d.dept_id;
