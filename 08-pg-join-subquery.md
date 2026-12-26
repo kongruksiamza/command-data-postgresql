@@ -17,9 +17,9 @@ SELECT
     ep.positions
 FROM employees AS e
 JOIN employees_projects AS ep
-    ON e.emp_id = ep.emp_id
+ON e.emp_id = ep.emp_id
 JOIN projects AS p
-    ON ep.project_id = p.project_id
+ON ep.project_id = p.project_id
 ORDER BY e.emp_id, p.project_id;
 ```
 ## ⬅️ LEFT JOIN
