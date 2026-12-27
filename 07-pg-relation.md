@@ -120,7 +120,7 @@ WHERE emp_id = 'EMP002';
 ## 📁 สร้างตารางโครงการ (projects)
 ```
 CREATE TABLE projects (
-  project_id   VARCHAR(5) PRIMARY KEY,
+  project_id   VARCHAR(10) PRIMARY KEY,
   project_name VARCHAR(100) NOT NULL,
   start_date   DATE, -- วันเริ่มโครงการ
   end_date     DATE, -- วันสิ้นสุดโครงการ
@@ -132,7 +132,7 @@ CREATE TABLE projects (
 ```
 CREATE TABLE employees_projects (
   emp_id     VARCHAR(10) NOT NULL,
-  project_id VARCHAR(5) NOT NULL,
+  project_id VARCHAR(10) NOT NULL,
   positions  VARCHAR(50), -- หน้าที่ของพนักงานในแต่ละโครงการ
 
   PRIMARY KEY (emp_id, project_id),
