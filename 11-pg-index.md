@@ -46,12 +46,12 @@ WHERE email = 'employee500@company.com'; -- ระบุอีเมลที่
 ### สร้าง index (project_id)
 ```
 CREATE INDEX idx_employee_projects_project_id
-ON employee_projects (project_id);
+ON employees_projects (project_id);
 ```
 ### ค้นหาพนักงานที่เข้าร่วมแต่ละโครงการ
 ```
 SELECT *
-FROM employee_projects
+FROM employees_projects
 WHERE project_id = 'PJ002';
 ```
 ## 🧩 Composite Index
