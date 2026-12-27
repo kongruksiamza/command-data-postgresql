@@ -25,7 +25,7 @@ FROM employees;
 DROP VIEW employee_details;
 ```
 ## 🎯 สร้างวิวแบบกำหนดเงื่อนไข
-### สร้างวิวสำหรับดูข้อมูลพนักงานเฉพาะแผนก DP01
+### สร้างวิวสำหรับดูข้อมูลพนักงานเฉพาะแผนก DP05
 ```
 CREATE VIEW dp01_employee_details AS
 SELECT
@@ -33,7 +33,7 @@ SELECT
     emp_name,
     salary
 FROM employees
-WHERE dept_id = 'DP01';
+WHERE dept_id = 'DP05';
 ```
 ### ดึงข้อมูลทั้งหมดมาใช้งาน
 ```
