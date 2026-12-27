@@ -65,21 +65,21 @@ ON employees (dept_id, salary);
 ```
 SELECT *
 FROM employees
-WHERE dept_id = 'DP01';
+WHERE dept_id = 'DP05';
 ```
 
 ### ค้นหาข้อมูลพนักงานตามรหัสแผนกและเงินเดือน
 ```
 SELECT *
 FROM employees
-WHERE dept_id = 'DP01'
+WHERE dept_id = 'DP05'
 AND salary > 30000;
 ```
 ### ค้นหาข้อมูลพนักงานตามรหัสแผนกและเรียงลำดับเงินเดือน
 ```
 SELECT *
 FROM employees
-WHERE dept_id = 'DP01'
+WHERE dept_id = 'DP05'
 ORDER BY salary DESC;
 ```
 
