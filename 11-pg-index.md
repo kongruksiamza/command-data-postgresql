@@ -45,7 +45,7 @@ WHERE email = 'employee500@company.com'; -- ระบุอีเมลที่
 ## 🗂️ ค้นหาโครงการ
 ### สร้าง index (project_id)
 ```
-CREATE INDEX idx_employee_projects_project_id
+CREATE INDEX idx_employees_projects_project_id
 ON employees_projects (project_id);
 ```
 ### ค้นหาพนักงานที่เข้าร่วมแต่ละโครงการ
