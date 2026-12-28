@@ -22,3 +22,5 @@ INSERT INTO employees (emp_id, emp_name, salary, email, dept_id) VALUES
 ('EMP009', 'ภัทรพล', 22000, 'pattharapol@company.com', 'DP05'),
 ('EMP010', 'ศิริพร', 38000, 'siriporn@company.com', 'DP05'),
 ('EMP011', 'ก้องรักสยาม', 28000, 'kong@company.com', 'DP05');
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
