@@ -8,3 +8,5 @@ INSERT INTO employees_accounts (user_id, email, passwords) VALUES
 ('U07', 'apisit@company.com', 'pass_007'),
 ('U08', 'chon@company.com', 'pass_008'),
 ('U11', 'kong@company.com', 'pass_011');
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
