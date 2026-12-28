@@ -15,3 +15,5 @@ CREATE TABLE employees (
     ON DELETE RESTRICT
     ON UPDATE CASCADE
 );
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
