@@ -7,3 +7,5 @@ CREATE TABLE employees_accounts (
     ON UPDATE CASCADE
     ON DELETE CASCADE
 );
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
