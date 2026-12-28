@@ -23,3 +23,5 @@ CREATE TABLE employees_projects (
     ON UPDATE CASCADE
     ON DELETE RESTRICT
 );
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
