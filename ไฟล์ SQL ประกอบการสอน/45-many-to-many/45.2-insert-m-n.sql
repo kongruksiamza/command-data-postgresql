@@ -23,3 +23,5 @@ INSERT INTO employees_projects (emp_id, project_id, positions) VALUES
 ('EMP010', 'PJ005', 'Data Engineer'),
 ('EMP011', 'PJ001', 'Project Manager'),
 ('EMP011', 'PJ002', 'System Analyst');
+
+-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น)
