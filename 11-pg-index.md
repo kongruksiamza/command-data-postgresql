@@ -11,7 +11,7 @@ ON employees (dept_id); -- ระบุคอลัมน์รหัสแผ�
 ```
 SELECT *
 FROM employees
-WHERE dept_id = 'DPxx'; -- ระบุเงื่อนไขเป็นรหัสแผนก
+WHERE dept_id = 'DP07'; -- ระบุเงื่อนไขเป็นรหัสแผนก
 ```
 
 ## 💰 ค้นหาเงินเดือน
