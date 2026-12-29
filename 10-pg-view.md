@@ -17,7 +17,7 @@ SELECT
     emp_id,
     emp_name,
     salary,
-	dept_id
+    dept_id
 FROM employees;
 ```
 ## 🗑️ ลบวิว
