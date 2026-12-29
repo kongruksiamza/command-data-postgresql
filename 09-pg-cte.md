@@ -5,7 +5,7 @@
 WITH dept_employees AS(
     SELECT *
     FROM employees
-    WHERE dept_id = 'DP01'
+    WHERE dept_id = 'DP03'
 )
 ```
 ### เรียกใช้งาน CTE
@@ -15,12 +15,12 @@ FROM dept_employees;
 ```
 
 ## 🔗 Multiple CTE
-### ดึงข้อมูลพนักงานในแผนก DP01
+### ดึงข้อมูลพนักงานในแผนก DP03
 ```
 WITH dept_employees AS(
     SELECT *
     FROM employees
-    WHERE dept_id = 'DP01'
+    WHERE dept_id = 'DP03'
 ),
 ```
 ### กรองเอาเฉพาะคนที่มีเงินเดือนมากกว่า 30,000 บาท
@@ -58,15 +58,15 @@ FROM new_employee;
 
 ## ✏️ CTE & UPDATE
 
-### เตรียมข้อมูลพนักงานในแผนก DP01
+### เตรียมข้อมูลพนักงานในแผนก DP03
 ```
 WITH target_employees AS (
     SELECT emp_id
     FROM employees
-    WHERE dept_id = 'DP01'
+    WHERE dept_id = 'DP03'
 )
 ```
-### ปรับเงินเดือนพนักงานในแผนก DP01 เพิ่มขึ้น 2,000 บาท
+### ปรับเงินเดือนพนักงานในแผนก DP03 เพิ่มขึ้น 2,000 บาท
 ```
 UPDATE employees
 SET salary = salary + 2000
