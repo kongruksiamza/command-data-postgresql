@@ -27,7 +27,7 @@ DROP VIEW employee_details;
 ## 🎯 สร้างวิวแบบกำหนดเงื่อนไข
 ### สร้างวิวสำหรับดูข้อมูลพนักงานเฉพาะแผนก DP05
 ```
-CREATE VIEW dp01_employee_details AS
+CREATE VIEW dp05_employee_details AS
 SELECT
     emp_id,
     emp_name,
