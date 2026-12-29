@@ -42,7 +42,7 @@ FROM high_salary;
 ```
 WITH new_employee AS (
     SELECT
-	'EMP55' AS emp_id,
+	'EMP055' AS emp_id,
     	'สมศรี' AS emp_name,
     	25000 AS salary,
 	'somsri@email.com' AS email,
