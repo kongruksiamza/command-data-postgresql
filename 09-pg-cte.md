@@ -42,11 +42,11 @@ FROM high_salary;
 ```
 WITH new_employee AS (
     SELECT
-		'EMP55' AS emp_id,
-        'สมศรี' AS emp_name,
-        25000 AS salary,
-		'somsri@email.com' AS email,
-        'DP01' AS dept_id
+	'EMP55' AS emp_id,
+    	'สมศรี' AS emp_name,
+    	25000 AS salary,
+	'somsri@email.com' AS email,
+    	'DP03' AS dept_id
 )
 ```
 ### นำข้อมูลจาก CTE ไปเพิ่มลงในตาราง
