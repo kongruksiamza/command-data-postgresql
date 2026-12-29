@@ -5,7 +5,7 @@
 WITH dept_employees AS(
     SELECT *
     FROM employees
-    WHERE dept_id = 'DP03'
+    WHERE dept_id = 'DP05'
 )
 ```
 ### เรียกใช้งาน CTE
@@ -15,12 +15,12 @@ FROM dept_employees;
 ```
 
 ## 🔗 Multiple CTE
-### ดึงข้อมูลพนักงานในแผนก DP03
+### ดึงข้อมูลพนักงานในแผนก DP05
 ```
 WITH dept_employees AS(
     SELECT *
     FROM employees
-    WHERE dept_id = 'DP03'
+    WHERE dept_id = 'DP05'
 ),
 ```
 ### กรองเอาเฉพาะคนที่มีเงินเดือนมากกว่า 30,000 บาท
