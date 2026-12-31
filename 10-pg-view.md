@@ -3,7 +3,7 @@
 ## 1️⃣ สร้างวิวจากตารางเดียว
 ### สร้างวิวสำหรับดูข้อมูลพนักงานทั้งหมด
 ```
-CREATE VIEW employee_details AS
+CREATE VIEW employees_details AS
 SELECT
     emp_id,
     emp_name,
@@ -12,7 +12,7 @@ FROM employees;
 ```
 ### สร้างและแทนที่วิวสำหรับดูข้อมูลพนักงาน
 ```
-CREATE OR REPLACE VIEW employee_details AS
+CREATE OR REPLACE VIEW employees_details AS
 SELECT
     emp_id,
     emp_name,
@@ -22,12 +22,12 @@ FROM employees;
 ```
 ## 🗑️ ลบวิว
 ```
-DROP VIEW employee_details;
+DROP VIEW employees_details;
 ```
 ## 🎯 สร้างวิวแบบกำหนดเงื่อนไข
 ### สร้างวิวสำหรับดูข้อมูลพนักงานเฉพาะแผนก DP05
 ```
-CREATE VIEW dp05_employee_details AS
+CREATE VIEW dp05_employees_details AS
 SELECT
     emp_id,
     emp_name,
@@ -38,20 +38,20 @@ WHERE dept_id = 'DP05';
 ### ดึงข้อมูลทั้งหมดมาใช้งาน
 ```
 SELECT *
-FROM dp05_employee_details;
+FROM dp05_employees_details;
 ```
 
 ### ดึงข้อมูลเฉพาะคอลัมน์ที่สนใจมาใช้งาน
 ```
 SELECT emp_name,salary
-FROM dp05_employee_details;
+FROM dp05_employees_details;
 ```
 
 ## 📚 สร้างวิวจากหลายตาราง
 
 ### เชื่อมโยงข้อมูลจากตารางพนักงานและตารางแผนก
 ```
-CREATE VIEW employee_details AS
+CREATE VIEW employees_details AS
 SELECT
     e.emp_id,
     e.emp_name,
@@ -64,12 +64,12 @@ ON e.dept_id = d.dept_id;
 ### ดึงข้อมูลทั้งหมดมาใช้งาน
 ```
 SELECT *
-FROM employee_details;
+FROM employees_details;
 ```
 ### ดึงข้อมูลเฉพาะคอลัมน์ที่สนใจมาใช้งาน
 ```
 SELECT emp_name,dept_name
-FROM employee_details;
+FROM employees_details;
 ```
 
 <!-- จัดทำโดย ก้องรักสยาม (ใช้ประกอบสื่อการสอนเนื้อหา PostgreSQL เท่านั้น) -->
